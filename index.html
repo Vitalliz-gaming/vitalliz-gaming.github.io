@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stone Echoes: Ball Maze</title>
+<meta name="description" content="Roll a stone ball through 120 castle mazes. Break walls, find keys, escape! A calm 3D maze game for Android by Vitalliz.">
+<meta property="og:title" content="Stone Echoes: Ball Maze">
+<meta property="og:description" content="Roll a stone ball through 120 castle mazes. Break walls, find keys, escape!">
+<meta property="og:image" content="img/feature.png">
+<link rel="icon" href="img/icon.png">
+<style>
+  @font-face { font-family: "Cinzel"; src: url("fonts/Cinzel-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+  :root { --bg: #0e0c0a; --panel: #1a1612; --gold: #f0d48a; --gold-dim: #b8924a; --text: #e9e1d2; --muted: #a89c88; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--gold); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 40px 0 24px; display: flex; align-items: center; gap: 20px; }
+  header img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.6); }
+  h1, h2 { font-family: "Cinzel", Georgia, serif; color: var(--gold); letter-spacing: .02em; margin: 0; }
+  h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; }
+  h2 { font-size: 24px; margin: 40px 0 12px; }
+  .tagline { color: var(--muted); margin: 6px 0 0; }
+  .hero { width: 100%; border: 3px solid var(--gold-dim); border-radius: 6px; display: block; }
+  .play { display: inline-block; margin: 28px 0 8px; padding: 14px 28px; background: var(--gold); color: #1a130a; font-family: "Cinzel", Georgia, serif; font-size: 20px; text-decoration: none; border-radius: 6px; }
+  .play:hover { background: #f7e2a8; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .shots img { width: 100%; border-radius: 6px; border: 2px solid #3a3026; display: block; }
+  footer { margin: 56px 0 0; padding: 24px 0 40px; border-top: 1px solid #2c251d; color: var(--muted); font-size: 15px; }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="img/icon.png" alt="Stone Echoes app icon">
+    <div>
+      <h1>Stone Echoes</h1>
+      <p class="tagline">A calm 3D ball maze game by Vitalliz</p>
+    </div>
+  </header>
+
+  <img class="hero" src="img/feature.png" alt="Stone Echoes: the castle gate at dusk">
+
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.vitalliz.stone_echoes">Get it on Google Play</a>
+
+  <h2>Roll your way out of the castle</h2>
+  <p>Roll a heavy stone ball through the halls of an old castle and reach the treasure chest at the end of every maze. No lives, no time limits: just you, the ball and a labyrinth full of secrets.</p>
+  <ul>
+    <li>120 levels in 6 chapters, each with a new kind of wall</li>
+    <li>Cracked walls to break, echo walls to pass through, bumpers, portcullises, and keys for locked doors</li>
+    <li>Endless random mazes in three sizes</li>
+    <li>Coins to collect and 10 ball skins to unlock</li>
+    <li>Plays fully offline, no account needed</li>
+  </ul>
+
+  <div class="shots">
+    <img src="img/shot1.jpg" alt="The gold ball at a portcullis, the treasure chest glowing behind it" loading="lazy">
+    <img src="img/shot2.jpg" alt="A whole maze seen from above, with special walls lit" loading="lazy">
+    <img src="img/shot3.jpg" alt="The ball skin shop" loading="lazy">
+  </div>
+
+  <h2>Support</h2>
+  <p>Questions, bugs or ideas? Write to <a href="mailto:vitalliz.info@gmail.com">vitalliz.info@gmail.com</a>.</p>
+
+  <footer>
+    <p><a href="https://sites.google.com/view/stoneechoes/p%C3%A1gina-principal">Privacy policy</a></p>
+    <p>&copy; 2026 Vitalliz. Google Play is a trademark of Google LLC.</p>
+    <p>Font: Cinzel, under the <a href="fonts/OFL.txt">SIL Open Font License</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
